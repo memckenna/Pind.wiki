@@ -2,13 +2,14 @@ A list of user stories and acceptance criteria for each user story.
 
 ## Account Login and Sign Up
 * Signup: As an unregistered/unauthorized user, I want to be able to sign up for the site homepage.
-* > On the /signup page:
-* > > I would like to enter my email, full name, username, password to sign up.
-* > > I would like to automatically get logged in after sign up and be redirected to the Instagram feed.
-* > > > So I can seamlessly access the site’s functionality.
-* > If I enter invalid sign up info:
-* > > I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-* > > > So I can try again without needing to refill form data.
+   * On the /signup page:
+      * I would like to enter my email, full name, username, password to sign up.
+      * I would like to automatically get logged in after sign up and be redirected to the Instagram feed.
+        * So I can seamlessly access the site’s functionality.
+   * If I enter invalid sign up info:
+      * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
+        (except my password).
+        * So I can try again without needing to refill form data.
 
 * Account Log In: As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * > When I'm on the /login page:
