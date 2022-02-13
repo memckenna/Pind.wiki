@@ -1,1 +1,1 @@
-Database Schema
+PostgresQL database schema.
