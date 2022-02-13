@@ -1,26 +1,26 @@
 PostgresQL database schema.
 
-`DB Diagram`
+## `DB Diagram`
 
 
 ***
 
-`Users`
+## `Users`
 
 ***
 
-`Pins`
+## `Pins`
 
 ***
 
-`Boards`
+## `Boards`
 
 ***
 
-`Pin_Boards`
+## `Pin_Boards`
 
 ***
 
-`Follows`
+## `Follows`
 
 ***
