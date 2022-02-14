@@ -2,7 +2,8 @@ PostgresQL database schema.
 
 ## `DB Diagram`
 
-![Image 2-13-22 at 3 40 PM](https://user-images.githubusercontent.com/81714737/153776781-afa89da6-3353-4743-a0e5-53c3d22f0dcc.jpg)
+
+![EFE5EF4A-8555-400C-988B-17E41DECBFEF](https://user-images.githubusercontent.com/81714737/153962186-0b5df91f-ef88-4702-85d3-a531b40c229c.jpeg)
 
 
 
@@ -29,7 +30,6 @@ PostgresQL database schema.
 | description    | TEXT          | NOT NULL         |
 | source_link    | TEXT          | NOT NULL         |
 | photo_url      | TEXT          | NOT NULL         |
-| organized      | BOOLEAN       | NOT NULL         |
 | user_id        | INTEGER       | NOT NULL         |
 
 
