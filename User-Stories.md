@@ -29,18 +29,32 @@ A list of user stories and acceptance criteria for each user story.
 * Authenticated Users: If I am already authenticated and logged in, if I navigate to the root of the site, I will automatically get redirected to /dashboard(maybe feed)/.
    * If I am not authenticated already, I will be redirected to a page that asks me to log in or sign up.
 
-## Feed/Dashboard
-
 
 ## User Profile
+* CREATE: 
+* READ:
+* UPDATE:
 
 
 ## Boards
+* CREATE: 
+* READ:
+* UPDATE:
+* DELETE:
 
 
 ## Pins
+* CREATE: 
+* READ:
+* UPDATE:
+* DELETE:
+
+
+## Feed/Dashboard
 
 
 ## Follows
-
+* CREATE: 
+* READ:
+* DELETE:
 
