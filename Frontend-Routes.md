@@ -1,6 +1,6 @@
 Routes that return an HTML page that the user can interact with.
 
-Logged Out 
+# Logged Out 
 
 ***
 
@@ -8,6 +8,11 @@ Logged Out
 * `GET /`
    * `Login Modal`
    * `Sign up Modal`
+
+# Logged In
+
+***
+
 
 ## User Profile Page
 * `GET /users/:id`
