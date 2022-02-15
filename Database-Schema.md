@@ -30,7 +30,7 @@ PostgresQL database schema.
 | description    | TEXT          | NOT NULL         |
 | source_link    | TEXT          | NOT NULL         |
 | photo_url      | TEXT          | NOT NULL         |
-| user_id        | INTEGER       | NOT NULL         |
+| user_id        | INTEGER       | NOT NULL, FK     |
 
 * `user_id` references `users` table
 
@@ -42,7 +42,7 @@ PostgresQL database schema.
 | title          | STRING(255)   | NOT NULL         |
 | description    | TEXT          | NOT NULL         |
 | public         | BOOLEAN       | NOT NULL         |
-| user_id        | INTEGER       | NOT NULL         |
+| user_id        | INTEGER       | NOT NULL, FK     |
 
 * `user_id` references `users` table
 
@@ -52,8 +52,8 @@ PostgresQL database schema.
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
-| pin_id         | INTEGER       | NOT NULL         |
-| board_id       | INTEGER       | NOT NULL         |
+| pin_id         | INTEGER       | NOT NULL, FK     |
+| board_id       | INTEGER       | NOT NULL, FK     |
 
 * `pin_id` references `pins` table
 * `board_id` references `boards` table
@@ -64,21 +64,35 @@ PostgresQL database schema.
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
-| follower_id    | INTEGER       | NOT NULL         |
-| followed_id    | INTEGER       | NOT NULL         |
+| follower_id    | INTEGER       | NOT NULL, FK     |
+| followed_id    | INTEGER       | NOT NULL, FK     |
 
 * `follower_id` references the id of `users` table that is doing the following
 * `followed_id` references the id of the `users` table that is being followed
 
 
-## BONUS
+# BONUS
+
+## `Comments`
 
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
 | content        | TEXT          | NOT NULL         |
-| pin_id         | INTEGER       | NOT NULL         |
-| user_id        | INTEGER       | NOT NULL         |
+| pin_id         | INTEGER       | NOT NULL, FK     |
+| user_id        | INTEGER       | NOT NULL, FK     |
 
 * `pin_id` references `pins` table
+* `user_id` references `users` table
+
+
+## `board_follows`
+
+| Column Name    | Datatype      | Constraints      |
+|----------------|---------------|------------------|
+| id             | INTEGER       | PK, NOT NULL     |
+| user_id        | INTEGER       | NOT NULL, FK     |
+| board_id       | INTEGER       | NOT NULL, FK     |
+
+* `board_id` references `boards` table
 * `user_id` references `users` table
