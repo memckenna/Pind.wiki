@@ -13,9 +13,17 @@ Routes that return an HTML page that the user can interact with.
 
 ***
 
-
+## Discovery/Feed Page
+* `GET /`
+   
 ## User Profile Page
 * `GET /users/:id`
 
+## Boards
+* `GET /boards/:id`
+* `POST /boards/new`
 
-## 
+## Pins
+* `GET /pins/:id`
+* `POST /pins/new`
+
