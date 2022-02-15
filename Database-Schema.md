@@ -59,7 +59,7 @@ PostgresQL database schema.
 * `board_id` references `boards` table
 
 
-## `Follows`
+## `User Follows`
 
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
