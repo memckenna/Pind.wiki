@@ -1,10 +1,11 @@
 List of features for the app.
 
-## Account Login/Signup
+## Account Login/Signup/Logout/Demo Login
 * Users can sign up, log in, log out
-* Users can navigate the site using a demo login
-* Logged in users see a dashboard of pins based on the people they follow or similar pins
+* Users can try out the site using a demo login
+* Logged in users are directed to a dashboard of all pins including the pins of people they follow
 * Splash page redirect when user is not logged in
+* Users can't use certain features without logging in (creating a board, saving a pin, ect)
 
 ## User Profile Page and Boards
 * User profiles displays the user's name, username, people they are following and people that follow the user, and boards that the user has created
