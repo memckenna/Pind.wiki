@@ -32,6 +32,7 @@ PostgresQL database schema.
 | photo_url      | TEXT          | NOT NULL         |
 | user_id        | INTEGER       | NOT NULL         |
 
+* `user_id` references `users` table
 
 ## `Boards`
 
@@ -43,6 +44,7 @@ PostgresQL database schema.
 | public         | BOOLEAN       | NOT NULL         |
 | user_id        | INTEGER       | NOT NULL         |
 
+* `user_id` references `users` table
 
 
 ## `Pins_Boards`
@@ -53,6 +55,9 @@ PostgresQL database schema.
 | pin_id         | INTEGER       | NOT NULL         |
 | board_id       | INTEGER       | NOT NULL         |
 
+* `pin_id` references `pins` table
+* `board_id` references `boards` table
+
 
 ## `Follows`
 
@@ -62,3 +67,5 @@ PostgresQL database schema.
 | follower_id    | INTEGER       | NOT NULL         |
 | followed_id    | INTEGER       | NOT NULL         |
 
+* `follower_id` references the id of `users` table that is doing the following
+* `followed_id` references the id of the `users` table that is being followed
