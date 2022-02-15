@@ -34,6 +34,9 @@ List of features for the app.
 * Users can navigate to profiles of users they follow from the following list on profile page
 
 ## Bonus
+* Comments
+* Search Bar
 * Notifications
 * Private Boards
 * Likes
+
