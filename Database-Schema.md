@@ -69,3 +69,16 @@ PostgresQL database schema.
 
 * `follower_id` references the id of `users` table that is doing the following
 * `followed_id` references the id of the `users` table that is being followed
+
+
+## BONUS
+
+| Column Name    | Datatype      | Constraints      |
+|----------------|---------------|------------------|
+| id             | INTEGER       | PK, NOT NULL     |
+| content        | TEXT          | NOT NULL         |
+| pin_id         | INTEGER       | NOT NULL         |
+| user_id        | INTEGER       | NOT NULL         |
+
+* `pin_id` references `pins` table
+* `user_id` references `users` table
