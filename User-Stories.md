@@ -40,17 +40,48 @@ A list of user stories and acceptance criteria for each user story.
 
 
 ## Boards
-* CREATE: On profile page/pin detail page, I can create a new board to organize my pins that I have creates or saved.
-* READ: On profile page, I will be able to view all the boards that I have created. Also, I will be able to access other user's profiles to view boards that other users have created.
-* UPDATE: On profile page, I can hover over a board and and click the edit button or navigate to the board page and edit the board by selecting the edit button from the dropdown at the top of the page.
-* DELETE: From the edit board modal, I can delete the board by selected the delete button at the bottom of the modal.
+* CREATE: As a logged in user, I want to be able to create a board by looking either lookin for the plus button on my user profile page or while creating a pin.
+  * On the create/add modal:
+     * I can add a name/title for my board.
+  * After creating the board, I want to see the board appear on my user profile to confirm that it has been created.
+
+* READ: As a logged in user, I will be able to view all the boards that I have created. Also, I will be able to access other user's profiles to view boards that other users have created.
+  * While on a profile page:
+     * I will be able to see all the boards that have been created.
+     * I can click on a board to see all the pins that have been saved to that board
+
+* UPDATE: As a logged in user I will be able to edit a board that I created:
+  * When I am on my own user profile:
+     * I can click on the edit button for the board to edit the name/title.
+     * I can hover over a board and and click the edit button
+  * When on a single board page:
+     * I can edit the board by selecting the edit button from the dropdown at the top of the page.
+* DELETE: As a logged in user, I will be able to delete a board that I created.
+  * When I am on the edit board modal: 
+     * I can delete the board by selected the delete button at the bottom of the modal.
 
 
 ## Pins
-* CREATE: On all pages of the application, I can click the plus button on the bottom right corner to create a new pin by uploading a photo, adding a title, description, connect it to a board and add an optional source link.
-* READ: On profile page, I can view all the pins that I have created. Also, on the feed page, I can view all the pins that other users have created.
-* UPDATE: On pins that I have created, I can update the pin by clicking on the pin detail page and selecting the edit button to edit the details. 
-* DELETE: On the edit pin modal, I can select the delete button to delete the pin.
+* CREATE: As a logged in user, I can click the plus button on the bottom right corner to create a new pin by uploading a photo, adding a title, description, connect it to a board and add an optional source link
+  * On the create/add pin page/modal:
+    * I can drag a picture/upload a photo URL and be able to add a title, description, and a link to the pin.
+  * After creating the pin, I want to see that pin appear on the top of the feed page / user profile page to see that it has been created.
+
+* READ: As a logged in user, I want to be able to view other peoples pins that I follow as well as pins that are recommended and be able to continuously scroll down until my feed ends.
+  * On profile page:
+    * I can view all the pins that I have created.
+  * On feedpage:
+    * I can view all the pins that other users have created.
+  * While on a single pin:
+    * I will be able to see the pin details page displaying the title, description, picture, and source_url.
+
+* UPDATE: As a logged in user, I want to be able to edit a pin that I have created.
+  * On my profile page:
+    * I will be able to update the pin by clicking on the pin detail page and selecting the edit button to edit the details.
+
+* DELETE: As a logged in user, I want to be able to delete a pin that I have created.
+  * On the edit pin modal:
+    * I can select the delete button to delete the pin.
 
 
 ## Feed/Dashboard
