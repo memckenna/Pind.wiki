@@ -69,7 +69,7 @@ A list of user stories and acceptance criteria for each user story.
 
 * READ: As a logged in user, I want to be able to view other peoples pins that I follow as well as pins that are recommended and be able to continuously scroll down until my feed ends.
   * On profile page:
-    * I can view all the pins that I have created.
+    * I can view all the pins that I have created/saved or that other users have created/saved.
   * On feedpage:
     * I can view all the pins that other users have created.
   * While on a single pin:
