@@ -23,7 +23,8 @@ List of features for the app.
 * Logged in users can add a pin to the boards that they created
 * Logged in users can view individual pins by clicking image
 
-## Discover Feed on Home Page
+
+## Pin Feed on Home Page
 * Discover feed will display collection of pins
 * User can add a pin by clicking save button on hover to add to board
 * User can click pin/image to see the pin detail modal
