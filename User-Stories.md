@@ -84,25 +84,24 @@ A list of user stories and acceptance criteria for each user story.
     * I can select the delete button to delete the pin and be redirected back to the feed page.
 
 
-## Feed/Dashboard
+## Pin Feed/Dashboard
 * READ: On the feed/dashboard page, I can view all the pins that other users have created along with pins of users that I follow and be able to continuously scroll down until my feed ends.
 
-## Pins_Boards (BONUS)
+## Pins_Boards
 * READ: As a logged in user, I want to be able to view all the pins that I have added to my boards.
    * On the user profile:
       * I will be able to click on the board to view all the pins that have been saved to the board.
+   * On hover over pin:
+      * I will be able to view all the boards that I have created to save the pin to.
 * CREATE: As a logged in user, I want to be able to add a pin to a board that I have created.
    * On the user pin feed page:
       * I will be able to save a pin to a board that I have created by hovering over the pin and clicking on the board options modals to pick 
-        a board to save the pin to.
-   * On the create pin modal:
+        a board to save the pin too.
+   * On the create pin modal(BONUS):
       * I will be able to select a board to save my pin to when creating a new pin.
-* UPDATE: As a logged in user, I want to be able to edit a pin on a board that I have created. 
-   * On the users single board page:
-      * I will be able to hover of a pin to select the edit pin modal and have the option to update what board the pin will belong to.
 * DELETE: As a logged in user, I want to be able to delete a pin from a board that I have created. 
    * On the users single board page:
-      * I will be able to hover of a pin to select the edit pin modal and have the option to delete a pin from board.
+      * I will be able to hover of a pin to select the boards modal and have the option to un-save a pin from board.
 
 ## Follows (BONUS)
 * CREATE: On the pin detail modal and on other users profile page, I can follow or unfollow a user's profile.
